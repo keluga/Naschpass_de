@@ -1,25 +1,15 @@
 {
  "_info": "Automatisch (tools/check_links.py). Nicht von Hand bearbeiten, dafür gibt es sperrliste.json.",
  "eintraege": {
-  "https://www.awin1.com/pclick.php?p=46317252448&a=3111189&m=14403": {
-   "shop": "GOURVITA",
-   "seit": "2026-11-27",
-   "shop_url": "https://www.gourvita.com/hussel-schokoladenkringel-125g.html"
-  },
-  "https://www.awin1.com/pclick.php?p=45864270507&a=3111189&m=112586": {
+  "https://www.awin1.com/pclick.php?p=41889812109&a=3111189&m=112586": {
    "shop": "World of Sweets",
-   "seit": "2026-11-27",
-   "shop_url": "https://www.worldofsweets.de/Schulte-Dominosteine-Weisse-Schokolade-3kg.805910.html"
+   "seit": "2026-11-29",
+   "shop_url": "https://www.worldofsweets.de/Kaiser-Japanische-Minze-90g.325982.html"
   },
-  "https://www.awin1.com/pclick.php?p=46196784336&a=3111189&m=14403": {
-   "shop": "GOURVITA",
-   "seit": "2026-11-27",
-   "shop_url": "https://www.gourvita.com/heilemann-tisch-adventskalender-mini-pralinen-154g.html"
-  },
-  "https://www.awin1.com/pclick.php?p=43997469803&a=3111189&m=112586": {
+  "https://www.awin1.com/pclick.php?p=45989544087&a=3111189&m=112586": {
    "shop": "World of Sweets",
-   "seit": "2026-11-27",
-   "shop_url": "https://www.worldofsweets.de/Jimmy-s-Popcorn-Sweet-Chili-BBQ-with-Tabasco-90g.316483.html"
+   "seit": "2026-11-29",
+   "shop_url": "https://www.worldofsweets.de/Haribo-Kiss-Cola-vegan-150er.100209.html"
   }
  }
 }
