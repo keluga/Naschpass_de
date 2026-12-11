@@ -1,25 +1,35 @@
 {
  "_info": "Automatisch (tools/check_links.py). Nicht von Hand bearbeiten, dafür gibt es sperrliste.json.",
  "eintraege": {
-  "https://www.awin1.com/pclick.php?p=46264274387&a=3111189&m=14403": {
+  "https://www.awin1.com/pclick.php?p=46346000224&a=3111189&m=14403": {
    "shop": "GOURVITA",
-   "seit": "2026-12-09",
-   "shop_url": "https://www.gourvita.com/schulte-anis-geback-150g.html"
+   "seit": "2026-12-11",
+   "shop_url": "https://www.gourvita.com/viba-nougat-weihnachtsmannchen-10g.html"
   },
-  "https://www.awin1.com/pclick.php?p=46007884356&a=3111189&m=14403": {
-   "shop": "GOURVITA",
-   "seit": "2026-12-09",
-   "shop_url": "https://www.gourvita.com/hussel-schoko-spritzringe-zartbitter-100g.html"
+  "https://www.awin1.com/pclick.php?p=46066954560&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2026-12-11",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-stollen-400g.html?channable=0a097f69640038353830b3"
   },
-  "https://www.awin1.com/pclick.php?p=29220689437&a=3111189&m=14403": {
-   "shop": "GOURVITA",
-   "seit": "2026-12-09",
-   "shop_url": "https://www.gourvita.com/sabita-goan-paste-40g.html"
+  "https://www.awin1.com/pclick.php?p=46066954558&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2026-12-11",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-streuselkuchen-a-la-lebkuchen-400g.html?channable=0a097f696400383537383b"
   },
-  "https://www.awin1.com/pclick.php?p=41889812720&a=3111189&m=112586": {
+  "https://www.awin1.com/pclick.php?p=43997469803&a=3111189&m=112586": {
    "shop": "World of Sweets",
-   "seit": "2026-12-09",
-   "shop_url": "https://www.worldofsweets.de/Milka-Joghurt-100g.305117.html"
+   "seit": "2026-12-11",
+   "shop_url": "https://www.worldofsweets.de/Jimmy-s-Popcorn-Sweet-Chili-BBQ-with-Tabasco-90g.316483.html"
+  },
+  "https://www.awin1.com/pclick.php?p=46066954559&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2026-12-11",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winterkuchen-orange-400g.html?channable=0a097f696400383537393c"
+  },
+  "https://www.awin1.com/pclick.php?p=43993841950&a=3111189&m=14403": {
+   "shop": "GOURVITA",
+   "seit": "2026-12-11",
+   "shop_url": "https://www.gourvita.com/heilemann-vollmilch-choco-bits-susse-fruhlingsgrusse-56g.html"
   }
  }
 }
