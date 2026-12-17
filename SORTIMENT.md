@@ -1,20 +1,20 @@
-# Sortiment – Stand 2026-12-14
+# Sortiment – Stand 2026-12-16
 
 Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`). Volle Tabellen: `/pruefen/sortiment/` auf der Seite.
 
-**11349 Produkte** · ohne Herkunft 1902 · ohne Art 1139 · Preisvergleich-Karten 890 (1249 Doppel-Karten zusammengefasst) · übrige Sorten bei mehreren Shops 277
+**11226 Produkte** · ohne Herkunft 1902 · ohne Art 1126 · Preisvergleich-Karten 877 (1224 Doppel-Karten zusammengefasst) · übrige Sorten bei mehreren Shops 272
 
 ## Je Shop
 | Shop | Produkte | ohne Herkunft | ohne Art | ohne Preis | Bild schwach | Preis median |
 | --- | --- | --- | --- | --- | --- | --- |
-| World of Sweets | 6549 | 1440 | 875 | 0 | 11 | 3.14 € |
-| REWE | 1764 | 135 | 52 | 0 | 0 | 2.89 € |
+| World of Sweets | 6469 | 1446 | 860 | 0 | 11 | 3.19 € |
+| REWE | 1728 | 131 | 53 | 0 | 0 | 2.79 € |
 | Piccantino | 1359 | 36 | 12 | 0 | 41 | 4.39 € |
-| GOURVITA | 546 | 12 | 19 | 1 | 5 | 3.99 € |
-| Haushalt-und-Genuss | 479 | 0 | 27 | 0 | 0 | 3.89 € |
-| Der Feinschmecker Shop | 314 | 184 | 78 | 0 | 0 | 12.90 € |
-| Burghardt Delicious | 157 | 67 | 0 | 3 | 3 | 17.45 € |
-| decocino | 85 | 4 | 53 | 0 | 0 | 3.19 € |
+| GOURVITA | 541 | 12 | 18 | 1 | 5 | 3.95 € |
+| Haushalt-und-Genuss | 481 | 0 | 27 | 0 | 0 | 3.89 € |
+| Der Feinschmecker Shop | 313 | 183 | 80 | 0 | 0 | 11.99 € |
+| Burghardt Delicious | 156 | 66 | 0 | 3 | 3 | 16.95 € |
+| decocino | 83 | 4 | 53 | 0 | 0 | 3.19 € |
 | Sodapop | 36 | 0 | 0 | 0 | 0 | 8.50 € |
 | SugarGang | 24 | 3 | 2 | 0 | 0 | 4.80 € |
 | glytter | 22 | 20 | 18 | 0 | 0 | 14.95 € |
@@ -24,63 +24,63 @@ Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`).
 ## Herkunft
 | Herkunft | Produkte |
 | --- | --- |
-| deutschland | 5104 |
-| oesterreich | 920 |
-| usa | 723 |
-| italien | 650 |
-| schweiz | 440 |
+| deutschland | 5023 |
+| oesterreich | 922 |
+| usa | 718 |
+| italien | 642 |
 | skandinavien | 437 |
-| uk | 283 |
-| benelux | 272 |
+| schweiz | 419 |
+| uk | 284 |
+| benelux | 271 |
 | asien | 183 |
-| frankreich | 142 |
-| spanien | 136 |
-| orient | 81 |
+| frankreich | 138 |
+| spanien | 133 |
+| orient | 79 |
 | mexiko | 67 |
 | europa | 6 |
-| osteuropa | 3 |
+| osteuropa | 2 |
 
 ## Art
 | Art | Produkte |
 | --- | --- |
-| schokolade | 3207 |
-| kekse | 1392 |
-| getraenke | 1269 |
-| bonbons | 1169 |
-| snacks | 802 |
-| feinkost | 766 |
-| gummi | 703 |
-| chips | 612 |
-| eis | 124 |
-| boxen | 90 |
-| pralinen | 53 |
-| tee | 23 |
+| schokolade | 3145 |
+| kekse | 1366 |
+| getraenke | 1264 |
+| bonbons | 1154 |
+| snacks | 804 |
+| feinkost | 757 |
+| gummi | 705 |
+| chips | 615 |
+| eis | 121 |
+| boxen | 95 |
+| pralinen | 52 |
+| tee | 22 |
 
 ## Themenwelten
 | Welt | Produkte | Saison |
 | --- | --- | --- |
 | Halloween | 95 |  |
-| Adventskalender | 10 | aktiv |
-| Weihnachten & Geschenke | 438 | aktiv |
-| Schokolade & Pralinen | 3101 |  |
+| Adventskalender | 8 | aktiv |
+| Weihnachten & Geschenke | 388 | aktiv |
+| Schokolade & Pralinen | 3038 |  |
 | Japan & Asien | 136 |  |
-| USA | 671 |  |
-| Italien | 559 |  |
-| Schweiz | 418 |  |
-| Mexiko | 38 |  |
-| Skandinavien | 311 |  |
+| USA | 666 |  |
+| Italien | 549 |  |
+| Schweiz | 397 |  |
+| Mexiko | 39 |  |
+| Skandinavien | 314 |  |
 | Anders in der EU | 0 |  |
-| Sauer & scharf | 809 |  |
-| Getränke | 997 |  |
-| Nuss- & Fruchtsnacks | 458 |  |
-| Boxen & Geschenke | 285 |  |
-| Supermarkt-Klassiker | 1764 |  |
-| Filmabend | 1533 |  |
-| Party & Teilen | 903 |  |
-| Mitbringsel & Danke | 715 |  |
-| Geburtstag | 421 |  |
-| Für Naschkatzen | 973 |  |
-| Valentinstag | 55 |  |
+| Sauer & scharf | 806 |  |
+| Getränke | 992 |  |
+| Nuss- & Fruchtsnacks | 457 |  |
+| Boxen & Geschenke | 281 |  |
+| Supermarkt-Klassiker | 1728 |  |
+| Filmabend | 1537 |  |
+| Party & Teilen | 899 |  |
+| Mitbringsel & Danke | 695 |  |
+| Geburtstag | 419 |  |
+| Für Naschkatzen | 968 |  |
+| Valentinstag | 54 |  |
 | Ostern | 6 |  |
 
 ## Lücken
@@ -88,23 +88,23 @@ Häufigste Marken ohne Herkunft (Kandidaten für `brands.json`):
 
 | Marke | Produkte |
 | --- | --- |
-| (ohne Marke) | 285 |
+| (ohne Marke) | 286 |
 | Cool | 37 |
 | AHEAD | 35 |
-| Yummi Yummi | 31 |
+| Yummi Yummi | 32 |
 | Maxi Nutrition | 27 |
+| Sweet Flash | 24 |
+| World of Sweets | 23 |
 | Mellow Mellow | 23 |
 | Becky's | 23 |
-| Sweet Flash | 23 |
-| World of Sweets | 22 |
 | Edel | 17 |
 | More | 17 |
-| Barkleys | 16 |
 | Power System | 15 |
-| Suntjens | 13 |
+| Barkleys | 15 |
 | Gönrgy | 13 |
 | N.A! Nature Addicts | 12 |
 | burghardt-delicious.com | 11 |
+| Suntjens | 11 |
 | Bites we Love | 11 |
 | PiCK UP! | 11 |
 | elephant | 10 |
@@ -130,19 +130,19 @@ Häufigste Namen ohne Art (Kandidaten für Stichwörter in `site.json → filter
 | lakrids by bülow | 5 |
 | kölln hafer müsli | 5 |
 | haribo lakritz schnecken | 4 |
-| niederegger männersache marzipan | 4 |
 | bunter mix happy | 4 |
 | saurer mix happy | 4 |
 | veggie mix happy | 4 |
+| amaretti virginia soft | 4 |
 | de bron zoute | 4 |
 | vitalis knusper müsli | 4 |
 | bonne maman petits | 4 |
 | red band skipper | 4 |
-| rewe feine welt | 3 |
+| dr oetker seelenwärmer | 4 |
 | florida eis green | 3 |
 | dinkel max bio | 3 |
-| wicklein meistersinger gefüllte | 3 |
-| holland foodz zuckerstangen | 3 |
+| dr oetker high | 3 |
+| niederegger männersache marzipan | 3 |
 
 ## Dubletten (gleiche Sorte, mehrere Shops)
 | Sorte | Shops | Preis |
@@ -153,11 +153,10 @@ Häufigste Namen ohne Art (Kandidaten für Stichwörter in `site.json → filter
 | tony s chocolonely | Piccantino, REWE, World of Sweets | 2.29–22.99 € |
 | maxi nutrition protein | Haushalt-und-Genuss, REWE, World of Sweets | 1.99–32.99 € |
 | schwartau coffee shop | GOURVITA, REWE, World of Sweets | 2.79–11.29 € |
-| reese s peanut | REWE, SugarGang, World of Sweets | 1.49–3.99 € |
+| reese s peanut | REWE, SugarGang, World of Sweets | 0.99–3.99 € |
 | manner snack minis | Haushalt-und-Genuss, Piccantino, World of Sweets | 1.79–5.89 € |
 | ritter sport edelkakao | Haushalt-und-Genuss, REWE, World of Sweets | 2.19–2.49 € |
 | mars mixed minis | Haushalt-und-Genuss, REWE, World of Sweets | 4.99–24.99 € |
-| funny frisch intense | Haushalt-und-Genuss, REWE, World of Sweets | 1.69–3.09 € |
 | alnatura bio schoko | Haushalt-und-Genuss, Piccantino, REWE | 1.99–4.69 € |
 | dr oetker original | Haushalt-und-Genuss, Piccantino, REWE | 0.99–1.79 € |
 | pringles sour cream | Piccantino, REWE, World of Sweets | 2.79–3.49 € |
@@ -177,4 +176,5 @@ Häufigste Namen ohne Art (Kandidaten für Stichwörter in `site.json → filter
 | maryland snack nüsse | REWE, World of Sweets | 3.99–6.49 € |
 | funny frisch chipsfrisch | REWE, World of Sweets | 1.69–39.99 € |
 | kelly s chips | Haushalt-und-Genuss, Piccantino | 2.79–8.99 € |
+| maxi nutrition creamy | Haushalt-und-Genuss, World of Sweets | 2.29–24.99 € |
 
