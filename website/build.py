@@ -1268,6 +1268,11 @@ def ld_json(path, title, extra):
     return f'<script type="application/ld+json">{data.replace("</", "<\\/")}</script>'
 
 
+# Optional: weiterer Pinterest-Bestätigungscode aus site.json (leer = nichts ausgeben; der feste Code unten in page() bleibt)
+_pv = (site.get("pinterest_verify") or "").strip()
+PIN_VERIFY = f'<meta name="p:domain_verify" content="{e(_pv)}">' if _pv and _pv != "78aadb63136c2bf6dace7f2bbfd45f00" else ""
+
+
 def page(title, body, desc=None, path="/", og_img=None, script="", stamp="", ld=None, og_type="website"):
     desc = desc or site["intro"]
     if len(desc) < 90:  # zu kurze Beschreibungen zeigt Google nicht gern: mit Seitenbeschreibung auffüllen
@@ -1282,7 +1287,7 @@ def page(title, body, desc=None, path="/", og_img=None, script="", stamp="", ld=
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <meta name="theme-color" content="#EAF6F1"><link rel="canonical" href="{BASE}{path}">
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/static/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/static/logo.png">{robots}<meta name="p:domain_verify" content="78aadb63136c2bf6dace7f2bbfd45f00">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/static/favicon.png" type="image/png"><link rel="apple-touch-icon" href="/static/logo.png">{robots}<meta name="p:domain_verify" content="78aadb63136c2bf6dace7f2bbfd45f00">{PIN_VERIFY}
 <link rel="preload" href="/static/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="{og_type}"><meta property="og:site_name" content="Naschpass"><meta property="og:url" content="{BASE}{path}"><meta property="og:locale" content="de_DE">
 <meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
@@ -3174,11 +3179,24 @@ Vollständige Angaben im <a href="/impressum/">Impressum</a>.</p></section>"""
                        f'<figcaption style="font-size:12.5px"><b>{e(m["title"])}</b><br>Board: <b>{e(m["board"])}</b><br>'
                        f'<a class="morebtn" style="display:inline-block;margin-top:6px;font-size:13px;padding:6px 12px" href="{e(_pinit(m))}" target="_blank" rel="noopener">Auf Pinterest merken</a>'
                        f'</figcaption></figure>' for m in pm)
+        fi = pins.FEED_INFO  # Täglicher Pin-Feed (ein Pin pro Tag), siehe pins.py
+        feed_html = ""
+        if fi:
+            fl = "".join(f'<li><a href="{e(u)}">{e(BASE + u)}</a> ({"Länder" if k == "laender" else "Anlässe"})</li>' for k, u in fi["feeds"].items())
+            plan_rows = "".join(f'<tr><td>{d.strftime("%d.%m.%Y")}</td><td>{e(f or "–")}</td><td>{e(z or "kein Pin baubar")}</td></tr>' for d, f, z in fi["plan"])
+            thumbs = "".join(f'<figure style="margin:0"><a href="/pins/v/{e(v["datei"])}"><img src="/pins/v/{e(v["datei"])}" alt="Tages-Pin {e(v["ziel"])}" loading="lazy" style="width:100%;border-radius:14px"></a>'
+                             f'<figcaption style="font-size:12.5px"><b>{v["datum"].strftime("%d.%m.%Y")}</b> · {e(v["ziel"])}<br>{e(v["title"])}</figcaption></figure>' for v in fi["varianten"])
+            feed_html = ('<h2>Täglicher Pin-Feed</h2><p>Pinterest holt aus diesen RSS-Feeds täglich ein neues Pin (ein Pin pro Tag, ein Feed je Board). '
+                         f'Feed-Adressen für Pinterest (Profil → Einstellungen → Inhalte beanspruchen/Feeds):</p><ul>{fl}</ul>'
+                         f'<h3>Plan der nächsten 30 Tage</h3><table class="pt"><thead><tr><th>Datum</th><th>Feed</th><th>Ziel</th></tr></thead><tbody>{plan_rows}</tbody></table>'
+                         '<style>.pt{border-collapse:collapse;font-size:13px}.pt td,.pt th{border-bottom:1px solid var(--line);padding:4px 10px;text-align:left}</style>'
+                         f'<h3>Bilder der letzten {len(fi["varianten"])} Tage</h3>'
+                         f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px">{thumbs}</div>')
         write("pruefen/pins/index.html", page("Pins – Naschpass (intern)",
               f'<section class="prose" style="max-width:none"><h1>Pinterest-Pins ({len(pm)})</h1><p>Automatisch aus den Shop-Daten, Stand {TODAY.strftime("%d.%m.%Y")}. '
               f'So postest du einen Pin: „Auf Pinterest merken“ antippen, das angezeigte Board wählen (gibt es das noch nicht: „Pinnwand erstellen“ mit genau dem Namen), „Merken“. Bild, Link und Text sind schon drin. '
-              f'Daten: <a href="/pins/pins.json">pins.json</a></p>'
-              f'<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px">{grid}</div></section>', "Interne Pin-Übersicht.", "/pruefen/pins/"))
+              f'Daten: <a href="/pins/pins.json">pins.json</a></p>{feed_html}'
+              f'<h2>Einzel-Pins</h2><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px">{grid}</div></section>', "Interne Pin-Übersicht.", "/pruefen/pins/"))
     except Exception as ex:  # Pins dürfen den Build nie kaputt machen
         print(f"[Pins] übersprungen ({type(ex).__name__}: {ex})")
     write("geschenk/index.html", page("Geschenk-Finder – Naschpass", finder_page(),
