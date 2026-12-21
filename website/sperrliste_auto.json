@@ -1,10 +1,20 @@
 {
  "_info": "Automatisch (tools/check_links.py). Nicht von Hand bearbeiten, dafür gibt es sperrliste.json.",
  "eintraege": {
-  "https://www.awin1.com/pclick.php?p=46441323663&a=3111189&m=14403": {
+  "https://www.awin1.com/pclick.php?p=46381320662&a=3111189&m=14403": {
    "shop": "GOURVITA",
-   "seit": "2026-12-19",
-   "shop_url": "https://www.gourvita.com/hussel-susser-weihnachtsbeutel-215g.html"
+   "seit": "2026-12-21",
+   "shop_url": "https://www.gourvita.com/arko-anis-platzchen-150g.html"
+  },
+  "https://www.awin1.com/pclick.php?p=46253712054&a=3111189&m=112586": {
+   "shop": "World of Sweets",
+   "seit": "2026-12-21",
+   "shop_url": "https://www.worldofsweets.de/World-of-Sweets-Ostalgie-Box.320702.html"
+  },
+  "https://www.awin1.com/pclick.php?p=41889810889&a=3111189&m=112586": {
+   "shop": "World of Sweets",
+   "seit": "2026-12-21",
+   "shop_url": "https://www.worldofsweets.de/Halls-Extra-Strong-zuckerfrei-65g.315851.html"
   }
  }
 }
