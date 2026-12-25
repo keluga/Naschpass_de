@@ -1,20 +1,25 @@
 {
  "_info": "Automatisch (tools/check_links.py). Nicht von Hand bearbeiten, dafür gibt es sperrliste.json.",
  "eintraege": {
-  "https://www.awin1.com/pclick.php?p=46066954661&a=3111189&m=83939": {
+  "https://www.awin1.com/pclick.php?p=46066954560&a=3111189&m=83939": {
    "shop": "Haushalt-und-Genuss",
-   "seit": "2026-12-23",
-   "shop_url": "https://www.haushalt-und-genuss.at/oelz-zimt-waffeln-130g.html?channable=0a097f69640038393232b3"
+   "seit": "2026-12-25",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-stollen-400g.html?channable=0a097f69640038353830b3"
   },
-  "https://www.awin1.com/pclick.php?p=46066954556&a=3111189&m=83939": {
+  "https://www.awin1.com/pclick.php?p=46066954558&a=3111189&m=83939": {
    "shop": "Haushalt-und-Genuss",
-   "seit": "2026-12-23",
-   "shop_url": "https://www.haushalt-und-genuss.at/oelz-mini-bussi-zimt-250g.html?channable=0a097f6964003835373639"
+   "seit": "2026-12-25",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-streuselkuchen-a-la-lebkuchen-400g.html?channable=0a097f696400383537383b"
   },
-  "https://www.awin1.com/pclick.php?p=41889812720&a=3111189&m=112586": {
-   "shop": "World of Sweets",
-   "seit": "2026-12-23",
-   "shop_url": "https://www.worldofsweets.de/Milka-Joghurt-100g.305117.html"
+  "https://www.awin1.com/pclick.php?p=46066954559&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2026-12-25",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winterkuchen-orange-400g.html?channable=0a097f696400383537393c"
+  },
+  "https://www.awin1.com/pclick.php?p=45561048288&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2026-12-25",
+   "shop_url": "https://www.haushalt-und-genuss.at/soletti-dip-pikant-230ml.html?channable=0a097f696400383533393a"
   }
  }
 }
