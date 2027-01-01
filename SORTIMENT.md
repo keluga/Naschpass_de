@@ -1,22 +1,22 @@
-# Sortiment – Stand 2026-12-30
+# Sortiment – Stand 2026-12-31
 
 Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`). Volle Tabellen: `/pruefen/sortiment/` auf der Seite.
 
-**10951 Produkte** · ohne Herkunft 1985 · ohne Art 1031 · Preisvergleich-Karten 864 (1190 Doppel-Karten zusammengefasst) · übrige Sorten bei mehreren Shops 266
+**10946 Produkte** · ohne Herkunft 1989 · ohne Art 1032 · Preisvergleich-Karten 862 (1187 Doppel-Karten zusammengefasst) · übrige Sorten bei mehreren Shops 265
 
 ## Je Shop
 | Shop | Produkte | ohne Herkunft | ohne Art | ohne Preis | Bild schwach | Preis median |
 | --- | --- | --- | --- | --- | --- | --- |
-| World of Sweets | 6229 | 1437 | 784 | 0 | 11 | 3.04 € |
+| World of Sweets | 6211 | 1438 | 781 | 0 | 11 | 3.00 € |
 | REWE | 1692 | 137 | 47 | 0 | 0 | 2.79 € |
 | Piccantino | 1360 | 36 | 12 | 0 | 41 | 4.39 € |
 | GOURVITA | 523 | 13 | 11 | 1 | 5 | 3.95 € |
-| Haushalt-und-Genuss | 484 | 0 | 27 | 0 | 0 | 3.89 € |
-| Der Feinschmecker Shop | 317 | 189 | 75 | 0 | 0 | 12.90 € |
+| Haushalt-und-Genuss | 485 | 0 | 28 | 0 | 0 | 3.89 € |
+| Der Feinschmecker Shop | 324 | 190 | 76 | 0 | 0 | 12.90 € |
 | Burghardt Delicious | 156 | 66 | 0 | 3 | 3 | 16.95 € |
 | decocino | 85 | 83 | 51 | 0 | 0 | 3.19 € |
+| SugarGang | 39 | 5 | 6 | 0 | 0 | 3.59 € |
 | Sodapop | 35 | 0 | 0 | 0 | 0 | 4.99 € |
-| SugarGang | 34 | 3 | 4 | 0 | 0 | 4.32 € |
 | glytter | 22 | 20 | 17 | 0 | 0 | 19.95 € |
 | Asiafoodland | 12 | 0 | 3 | 12 | 0 | – |
 | my-choco-world | 2 | 1 | 0 | 2 | 0 | – |
@@ -24,17 +24,17 @@ Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`).
 ## Herkunft
 | Herkunft | Produkte |
 | --- | --- |
-| deutschland | 4630 |
-| oesterreich | 961 |
-| usa | 823 |
-| italien | 638 |
+| deutschland | 4622 |
+| oesterreich | 962 |
+| usa | 828 |
+| italien | 633 |
 | schweiz | 413 |
-| skandinavien | 391 |
-| uk | 256 |
-| benelux | 230 |
+| skandinavien | 383 |
+| uk | 259 |
+| benelux | 229 |
 | asien | 216 |
-| spanien | 130 |
-| frankreich | 128 |
+| frankreich | 133 |
+| spanien | 129 |
 | orient | 85 |
 | mexiko | 55 |
 | europa | 7 |
@@ -43,14 +43,14 @@ Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`).
 ## Art
 | Art | Produkte |
 | --- | --- |
-| schokolade | 3025 |
-| kekse | 1352 |
-| getraenke | 1261 |
-| bonbons | 1156 |
-| snacks | 814 |
+| schokolade | 3028 |
+| kekse | 1349 |
+| getraenke | 1263 |
+| bonbons | 1153 |
+| snacks | 809 |
 | feinkost | 745 |
-| gummi | 703 |
-| chips | 592 |
+| gummi | 701 |
+| chips | 594 |
 | eis | 109 |
 | boxen | 95 |
 | pralinen | 48 |
@@ -60,39 +60,39 @@ Automatisch aus `/sortiment.json` (nächtliche Action, `tools/sortiment_md.py`).
 | Welt | Produkte | Saison |
 | --- | --- | --- |
 | Halloween | 95 |  |
-| Adventskalender | 7 |  |
+| Adventskalender | 8 |  |
 | Weihnachten & Geschenke | 219 |  |
-| Schokolade & Pralinen | 2916 |  |
+| Schokolade & Pralinen | 2919 |  |
 | Japan & Asien | 170 |  |
-| USA | 759 |  |
-| Italien | 553 |  |
+| USA | 763 |  |
+| Italien | 548 |  |
 | Schweiz | 392 |  |
 | Mexiko | 30 |  |
-| Skandinavien | 276 |  |
+| Skandinavien | 269 |  |
 | Anders in der EU | 0 |  |
-| Sauer & scharf | 793 |  |
-| Getränke | 995 |  |
-| Nuss- & Fruchtsnacks | 452 |  |
-| Boxen & Geschenke | 274 |  |
+| Sauer & scharf | 792 |  |
+| Getränke | 997 |  |
+| Nuss- & Fruchtsnacks | 451 |  |
+| Boxen & Geschenke | 276 |  |
 | Supermarkt-Klassiker | 1692 |  |
-| Filmabend | 1508 |  |
-| Party & Teilen | 897 |  |
-| Mitbringsel & Danke | 677 |  |
+| Filmabend | 1506 |  |
+| Party & Teilen | 892 |  |
+| Mitbringsel & Danke | 674 |  |
 | Geburtstag | 405 |  |
-| Für Naschkatzen | 1094 |  |
+| Für Naschkatzen | 1099 |  |
 | Valentinstag | 58 |  |
-| Ostern | 5 |  |
+| Ostern | 6 |  |
 
 ## Lücken
 Häufigste Marken ohne Herkunft (Kandidaten für `brands.json`):
 
 | Marke | Produkte |
 | --- | --- |
-| (ohne Marke) | 508 |
+| (ohne Marke) | 511 |
 | Cool | 36 |
 | Yummi Yummi | 33 |
+| World of Sweets | 30 |
 | Maxi Nutrition | 30 |
-| World of Sweets | 29 |
 | AHEAD | 28 |
 | Sweet Flash | 27 |
 | Mellow Mellow | 24 |
@@ -137,12 +137,12 @@ Häufigste Namen ohne Art (Kandidaten für Stichwörter in `site.json → filter
 | veggie mix happy | 4 |
 | amaretti virginia soft | 4 |
 | vitalis knusper müsli | 4 |
-| red band skipper | 4 |
 | dr oetker seelenwärmer | 4 |
 | klepper klepper das | 4 |
 | sweet baby ray | 3 |
 | kellogg s crunchy | 3 |
 | bunter mix eine | 3 |
+| sweet balloon zuckerwatte | 3 |
 
 ## Dubletten (gleiche Sorte, mehrere Shops)
 | Sorte | Shops | Preis |

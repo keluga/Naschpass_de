@@ -1,4 +1,30 @@
 {
  "_info": "Automatisch (tools/check_links.py). Nicht von Hand bearbeiten, dafür gibt es sperrliste.json.",
- "eintraege": {}
+ "eintraege": {
+  "https://www.awin1.com/pclick.php?p=46066954558&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2027-01-01",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-streuselkuchen-a-la-lebkuchen-400g.html?channable=0a097f696400383537383b"
+  },
+  "https://www.awin1.com/pclick.php?p=46066954559&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2027-01-01",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winterkuchen-orange-400g.html?channable=0a097f696400383537393c"
+  },
+  "https://www.awin1.com/pclick.php?p=45561048288&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2027-01-01",
+   "shop_url": "https://www.haushalt-und-genuss.at/soletti-dip-pikant-230ml.html?channable=0a097f696400383533393a"
+  },
+  "https://www.awin1.com/pclick.php?p=46066954560&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2027-01-01",
+   "shop_url": "https://www.haushalt-und-genuss.at/oelz-winter-stollen-400g.html?channable=0a097f69640038353830b3"
+  },
+  "https://www.awin1.com/pclick.php?p=46005108499&a=3111189&m=83939": {
+   "shop": "Haushalt-und-Genuss",
+   "seit": "2027-01-01",
+   "shop_url": "https://www.haushalt-und-genuss.at/ritter-sport-haribo-pico-balla-vollmilchschokolade-100g.html?channable=0a097f69640038393231b2"
+  }
+ }
 }
